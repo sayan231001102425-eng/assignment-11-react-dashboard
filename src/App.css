@@ -1,0 +1,369 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f6f7fb;
+  color: #202338;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.sidebar-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 18px;
+  background: #fff;
+}
+
+.MuiDrawer-paper {
+  border-right: 1px solid #eceef3 !important;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  margin-bottom: 52px;
+}
+
+.brand-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #7865f5;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.brand h6 {
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #25243b;
+}
+
+.menu-label {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.2px !important;
+  color: #a0a3b1;
+  padding: 0 12px;
+  margin-bottom: 12px !important;
+}
+
+.sidebar-item {
+  border-radius: 10px !important;
+  margin-bottom: 7px !important;
+  color: #777b8d !important;
+  min-height: 48px;
+}
+
+.sidebar-item .MuiListItemIcon-root {
+  color: inherit;
+  min-width: 42px;
+}
+
+.sidebar-item.Mui-selected {
+  background: #f0edff !important;
+  color: #7865f5 !important;
+}
+
+.sidebar-item.Mui-selected:hover {
+  background: #e9e5ff !important;
+}
+
+.sidebar-item .MuiListItemText-primary {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 7px 4px;
+}
+
+.profile-name {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: #282a3b;
+}
+
+.profile-role {
+  font-size: 11px !important;
+  color: #999cac;
+  margin-top: 3px !important;
+}
+
+.main-content {
+  margin-left: 245px;
+  min-height: 100vh;
+}
+
+.topbar {
+  background: white !important;
+  color: #25243b !important;
+  border-bottom: 1px solid #eceef3;
+}
+
+.topbar .MuiToolbar-root {
+  min-height: 76px;
+  padding: 0 32px;
+}
+
+.topbar-title {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+}
+
+.breadcrumb {
+  font-size: 11px !important;
+  color: #9b9eae;
+  margin-top: 4px !important;
+}
+
+.notification-btn {
+  color: #777b8d !important;
+}
+
+.dashboard-body {
+  padding: 32px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.welcome-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.page-title {
+  font-size: 25px !important;
+  font-weight: 800 !important;
+  color: #24263a;
+}
+
+.page-subtitle {
+  font-size: 13px !important;
+  color: #9699a9;
+  margin-top: 7px !important;
+}
+
+.report-btn {
+  background: #7865f5 !important;
+  text-transform: none !important;
+  border-radius: 9px !important;
+  padding: 10px 18px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 5px 14px #7865f530 !important;
+}
+
+.stats-grid {
+  margin-bottom: 24px !important;
+}
+
+.stat-card,
+.chart-card,
+.orders-card {
+  height: 100%;
+  border: 1px solid #eceef3;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 18px #20233808 !important;
+}
+
+.stat-card .MuiCardContent-root {
+  padding: 21px !important;
+}
+
+.stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-title {
+  color: #9295a5;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+.stat-icon {
+  height: 40px;
+  width: 40px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+}
+
+.stat-value {
+  font-size: 27px !important;
+  font-weight: 800 !important;
+  color: #25273b;
+  margin-top: 14px !important;
+}
+
+.stat-change {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #12a887;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.stat-change svg {
+  font-size: 15px;
+}
+
+.stat-caption {
+  color: #a0a2af;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  margin-left: 3px !important;
+}
+
+.charts-grid {
+  margin-bottom: 24px !important;
+}
+
+.chart-card .MuiCardContent-root,
+.orders-card .MuiCardContent-root {
+  padding: 23px !important;
+}
+
+.chart-heading,
+.orders-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.chart-title {
+  color: #292b3e;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+.chart-subtitle {
+  color: #a0a2af;
+  font-size: 11px !important;
+  margin-top: 5px !important;
+}
+
+.chart-area {
+  width: 100%;
+  height: 260px;
+  margin-top: 25px;
+}
+
+.orders-heading {
+  margin-bottom: 22px;
+}
+
+.view-all-btn {
+  color: #7865f5 !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+}
+
+.orders-card .MuiTableCell-head {
+  color: #999cac;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  background: #fafaff;
+}
+
+.orders-card .MuiTableCell-body {
+  color: #4e5062;
+  font-size: 12px;
+  font-weight: 500;
+  padding-top: 17px;
+  padding-bottom: 17px;
+}
+
+.status-chip {
+  font-size: 10px !important;
+  font-weight: 700 !important;
+}
+
+.status-chip.completed {
+  background: #e5f8f1;
+  color: #159b72;
+}
+
+.status-chip.pending {
+  background: #fff3dc;
+  color: #d58b18;
+}
+
+.status-chip.cancelled {
+  background: #ffe9eb;
+  color: #e15b68;
+}
+
+.footer-text {
+  text-align: center;
+  color: #a3a5b1;
+  font-size: 11px !important;
+  margin-top: 28px !important;
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-body {
+    padding: 20px 14px;
+  }
+
+  .topbar .MuiToolbar-root {
+    padding: 0 15px;
+  }
+
+  .welcome-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-title {
+    font-size: 21px !important;
+  }
+
+  .stat-value {
+    font-size: 24px !important;
+  }
+
+  .chart-area {
+    height: 230px;
+  }
+
+  .orders-card .MuiCardContent-root {
+    padding: 14px !important;
+  }
+}
